@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tilni tanlang</title>
+
+<style>
+body{
+font-family:Arial;
+text-align:center;
+background:#e8f4ff;
+margin:0;
+}
+
+h1{
+background:#2a7ecb;
+color:white;
+padding:15px;
+margin:0;
+}
+
+.lang-btn{
+display:block;
+margin:20px;
+padding:15px;
+font-size:20px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:black;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+img{
+width:95%;
+margin:10px auto;
+display:block;
+}
+</style>
+
+<script>
+function showLang(lang){
+document.getElementById("menu").style.display="none";
+document.getElementById(lang).style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>Tilni tanlang / Choose language / Выберите язык</h1>
+
+<div id="menu">
+<a class="lang-btn" onclick="showLang('uz')">🇺🇿 O‘zbek</a>
+<a class="lang-btn" onclick="showLang('ru')">🇷🇺 Русский</a>
+<a class="lang-btn" onclick="showLang('en')">🇬🇧 English</a>
+</div>
+
+<div id="uz" style="display:none;">
+<img src="uz1.jpg">
+<img src="uz2.jpg">
+<img src="uz3.jpg">
+</div>
+
+<div id="ru" style="display:none;">
+<img src="ru1.jpg">
+<img src="ru2.jpg">
+<img src="ru3.jpg">
+</div>
+
+<div id="en" style="display:none;">
+<img src="en1.jpg">
+<img src="en2.jpg">
+<img src="en3.jpg">
+</div>
+
+</body>
+</html>
